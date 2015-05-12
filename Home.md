@@ -27,22 +27,18 @@ The baseline pipeline here is URL matching.
 * Loss: 64%
 * Remaining: 179 URLs (50 unique)
 
-## Do we have the actual URL in the web domain set?
-
-(to do)
+## Do we have the actual URLs in the web domain set?
 
 * Starting point: 179 URLs (50 unique)
-* Loss: 
-* Remaining: 
+* Loss: almost 100%
+* Remaining: a handful
 
-## Do we have the URL pair?
-
-* Starting point: 
-* Loss:
-* Remaining:
+There is something severely flawed here... Either CommonCrawl really does have hardly any of the URLs or the indices are buggy. I am waiting for Christian to figure this out.
 
 ## Do we extract the sentence pair?
 
-* Starting point: 
+For now, the starting point are the URLs from Linguee, for which we successfully downloaded HTML documents (file download word, French contains the matched word).
+
+* Starting point: 193 URL pairs
 * Loss:
 * Remaining:
