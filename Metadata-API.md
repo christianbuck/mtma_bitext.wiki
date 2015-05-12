@@ -136,6 +136,6 @@ For now this includes the full location of the source file, and the length and o
     d">
     <html [...]
 
-Format is warc header, empty line, http response header, empty line, html content. Check out [download_candidates.py](https://github.com/christianbuck/mtma_bitext/metadata/download_candidates.py) for downloading code in python using connection pools.
+Format is warc header, empty line, http response header, empty line, html content. Check out [download_candidates.py](https://github.com/christianbuck/mtma_bitext/blob/master/metadata/download_candidates.py) for downloading code in python using connection pools.
 
 Results from the metadata API are limited to 10000 per request, just to keep the result size reasonable. It's not super fast but I assume that's because of either the python interface or, more likely, because we're touching many files over NFS. For batch processing we can access the DB locally and use the C++ interface. 
