@@ -1,6 +1,6 @@
 The metadata API allows querying with a partial URL prefix and (optionally) a crawl name. Subdomains are ignored.
 
-    $ curl "http://statmt.org:9231/query_domain?domain=hettahuskies&crawl=2013_20"
+    $ curl "http://statmt.org:8030/query_domain?domain=hettahuskies&crawl=2013_20"
 
     {
       "unique_urls": [
@@ -26,7 +26,7 @@ The metadata API allows querying with a partial URL prefix and (optionally) a cr
 
 Note how subdomains are (intentionally) ignored. If there were other suffixes but .com they would all be here. Include the suffix if needed:
 
-    $ curl "http://statmt.org:9231/query_domain?domain=hettahuskies.de&crawl=2013_20"
+    $ curl "http://statmt.org:8030/query_domain?domain=hettahuskies.de&crawl=2013_20"
 
     {
       "unique_urls": [],
@@ -39,14 +39,14 @@ No results here because we only have .com urls for that domain.
 
 If 'crawl' is not specified, we get results from all crawls at once. For now only 2013_20 is indexed though. Get a list by using the _crawls_ endpoint:
 
-    $ curl "http://statmt.org:9231/crawls"
+    $ curl "http://statmt.org:8030/crawls"
     {
       "crawls": [ "2013_20" ]
     }
 
 You can also query a full prefix of the path:
 
-    $ curl "http://statmt.org:9231/query_domain?domain=hettahuskies.com/Loc"
+    $ curl "http://statmt.org:8030/query_domain?domain=hettahuskies.com/Loc"
 
     {
       "unique_urls": [
@@ -61,7 +61,7 @@ You can also query a full prefix of the path:
 
 To get the full metadata stored for each URL just add &full:
 
-    curl "http://statmt.org:9231/query_domain?domain=hettahuskies.com/Loc&full"
+    curl "http://statmt.org:8030/query_domain?domain=hettahuskies.com/Loc&full"
     {
       "unique_urls": [
         "http://hettahuskies.com/Location/Location&maps/Scandinavia.php", 
