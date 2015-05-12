@@ -1,10 +1,10 @@
-Welcome to the mtma_bitext wiki!
+# Welcome to the mtma_bitext wiki!
 
-! Linguee Recall Study
+# Linguee Recall Study
 
 I selected 68 French words that occur 10 times in news2014.fr (I could select many more), and crawled them with Linguee. This gave me 736 URL pairs, along with aligned sentence fragments. The goal of the study is to find out how many of these we crawl with our baseline pipeline, so we have a sense of where we lose the most, and hence we could get the largest gain by better methods.
 
-!! Loss 1: Many pdf files
+## Loss 1: Many pdf files
 
 230 of the 736 URLs point to pdf files. These are not in CommonCrawl.
 
@@ -12,14 +12,14 @@ Total number of URLs: 736
 Loss: 31%
 Remaining: 506
 
-!! Do we have the URLs?
+## Do we have the URLs?
 
 Are the URLs currently still alive?
 Do they exist in CommonCrawl?
 
 (still crunching the numbers)
 
-!! Do we select the web domain related to the URL in the baseline pipeline?
+## Do we select the web domain related to the URL in the baseline pipeline?
 
 The baseline pipeline here is URL matching.
 
@@ -27,7 +27,7 @@ Starting point: 506 URLs
 Loss: 64%
 Remaining: 179 URLs
 
-!! Do we have the actual URL in the web domain set?
+## Do we have the actual URL in the web domain set?
 
 (to do)
 
@@ -35,13 +35,13 @@ Starting point: 179 URLs
 Loss: 
 Remaining: 
 
-!! Do we have the URL pair?
+## Do we have the URL pair?
 
 Starting point: 
 Loss:
 Remaining:
 
-!! Do we extract the sentence pair?
+## Do we extract the sentence pair?
 
 Starting point: 
 Loss:
