@@ -8,9 +8,9 @@ I selected 68 French words that occur 10 times in news2014.fr (I could select ma
 
 230 of the 736 URLs point to pdf files. These are not in CommonCrawl.
 
-* Total number of URLs: 736
+* Total number of URLs: 736 (508 unique)
 * Loss: 31%
-* Remaining: 506
+* Remaining: 506 (367 unique)
 
 ## Do we have the URLs?
 
@@ -23,15 +23,15 @@ Do they exist in CommonCrawl?
 
 The baseline pipeline here is URL matching.
 
-* Starting point: 506 URLs
+* Starting point: 506 URLs (367 unique)
 * Loss: 64%
-* Remaining: 179 URLs
+* Remaining: 179 URLs (50 unique)
 
 ## Do we have the actual URL in the web domain set?
 
 (to do)
 
-* Starting point: 179 URLs
+* Starting point: 179 URLs (50 unique)
 * Loss: 
 * Remaining: 
 
