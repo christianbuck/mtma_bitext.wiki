@@ -4,7 +4,7 @@
 
 I selected 68 French words that occur 10 times in news2014.fr (I could select many more), and crawled them with Linguee. This gave me 736 URL pairs, along with aligned sentence fragments. The goal of the study is to find out how many of these we crawl with our baseline pipeline, so we have a sense of where we lose the most, and hence we could get the largest gain by better methods.
 
-## Loss 1: Many pdf files
+## PDF files
 
 230 of the 736 URLs point to pdf files. These are not in CommonCrawl.
 
