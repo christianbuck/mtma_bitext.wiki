@@ -6,11 +6,11 @@ I selected 68 French words that occur 10 times in news2014.fr (I could select ma
 
 ## PDF files
 
-230 of the 736 URLs point to pdf files. These are not in CommonCrawl.
+245 of the 736 URLs point to pdf files. These are not in CommonCrawl.
 
-* Total number of URLs: 736 (508 unique)
-* Loss: 31%
-* Remaining: 506 (367 unique)
+* Total number of URLs: 736 (646 unique)
+* Loss: 33%
+* Remaining: 491 (459 unique)
 
 ## Do we have the URLs?
 
@@ -23,7 +23,7 @@ Do they exist in CommonCrawl?
 
 The baseline pipeline here is URL matching.
 
-* Starting point: 506 URLs (367 unique)
+* Starting point: 491 (459 unique)
 * Loss: 64%
 * Remaining: 179 URLs (50 unique)
 
@@ -37,8 +37,13 @@ There is something severely flawed here... Either CommonCrawl really does have h
 
 ## Do we extract the sentence pair?
 
-For now, the starting point are the URLs from Linguee, for which we successfully downloaded HTML documents (file download word, French contains the matched word).
+For now, the starting point are the URLs from Linguee, for which we successfully downloaded HTML documents (file download word, French contains the matched word). We lose some URL pairs because the pages are Latin-1 encoded and grepping for the matched word (which is UTF-8) fails.
 
-* Starting point: 193 URL pairs
-* Loss:
-* Remaining:
+* URL pairs that are not PDF: 491 (459 unique)
+* Crawled with non-empty response: 310 URL pairs (285 unique)
+* Successfully crawled: 197 URL pairs (175 unique)
+* Loss: 60%
+
+Let's do some sentence extraction, and check 
+* if we get a sentence pair with the key word
+* if that matches what Linguee has
