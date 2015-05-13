@@ -77,6 +77,11 @@ The task of document alignment is to find the URL pair (that we know from Lingue
 * Both URLs found in domain: 39 URL pairs
 * Bitextor finished document alignment: 33 URL pairs --- temporary loss
 
+Task definition:
+* Given the site crawls in `/home/pkoehn/statmt/project/crawl/data/site-crawls` (Valhalla)
+* Align the web pages for each site
+* Answer key: `grep -v ^C /home/pkoehn/statmt/project/crawl/data/result-check-linguee-matches-in-site-downloads` 
+
 Bitextor performance:
 * Correct: 16 (48%)
 * Wrongly aligned: 6 (18%)
@@ -88,7 +93,7 @@ Bitextor misses obvious URL patterns:
 
 The 'unaligned' may be due to boilerplate removal, which removes everything and then de-duplicates pages.
 
-### Do we extract the sentence pair?
+### Sentence Alignment
 
 Let's do some sentence extraction, and check 
 * if we get a sentence pair with the key word
