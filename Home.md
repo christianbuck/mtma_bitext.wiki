@@ -46,3 +46,17 @@ For now, the starting point are the URLs from Linguee, for which we successfully
 Let's do some sentence extraction, and check 
 * if we get a sentence pair with the key word
 * if that matches what Linguee has
+
+# Are aligned web pages under the same web domain
+
+* Total number of URLs: 197 URL pairs
+* Web pages under same domain: 181 URL pairs
+* Not on same domain: 
+** www.fifa.com ne fr.fifa.com
+** eng.royalcanin.com ne www.royalcanin.com
+** www.uefa.com ne fr.uefa.com
+** voilesnews.fr ne www.voilesnews.fr
+** www.nintendo.fr ne www.nintendo.co.uk
+** www.nintendo.fr ne www.nintendo.pt
+** www.marcmaison.com ne www.marcmaison.fr
+
