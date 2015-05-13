@@ -19,7 +19,7 @@ Do they exist in CommonCrawl?
 
 (still crunching the numbers)
 
-## Do we select the web domain related to the URL in the baseline pipeline?
+## Do we select the web domains in the baseline pipeline related to the URLs?
 
 The baseline pipeline here is URL matching.
 
