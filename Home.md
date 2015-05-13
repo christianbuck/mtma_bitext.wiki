@@ -47,7 +47,9 @@ Let's do some sentence extraction, and check
 * if we get a sentence pair with the key word
 * if that matches what Linguee has
 
-# Are aligned web pages under the same web domain
+# Are aligned web pages under the same web domain?
+
+Most, yes. Over 90%. And the rest are similar.
 
 * Total number of URLs: 197 URL pairs
 * Web pages under same domain: 181 URL pairs
