@@ -82,14 +82,11 @@ Bitextor performance:
 * Wrongly aligned: 6 (18%)
 * Not aligned: 11 (33%)
 
+Bitextor misses obvious URL patterns:
+* www.fasska.com/fr/Home004f.html - www.fasska.com/en/Home004f.html
+* bugadacargnel.com/fr/pages/artistes73ef.html - bugadacargnel.com/en/pages/artistes73ef.html
 
-
-
-
-
-
-
-
+The 'unaligned' may be due to boilerplate removal, which removes everything and then de-duplicates pages.
 
 ### Do we extract the sentence pair?
 
