@@ -14,7 +14,6 @@ I selected 68 French words that occur 10 times in news2014.fr (I could select ma
 
 ## Do we have the URLs?
 
-Are the URLs currently still alive?
 Do they exist in CommonCrawl?
 
 (still crunching the numbers)
