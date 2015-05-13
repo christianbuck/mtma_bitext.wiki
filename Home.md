@@ -23,9 +23,9 @@ Do they exist in CommonCrawl?
 
 The baseline pipeline here is URL matching.
 
-* Starting point: 491 (459 unique)
-* Loss: 64%
-* Remaining: 179 URLs (50 unique)
+* Starting point: 490 (458 unique, 165 web domains)
+* Loss: 67%
+* Remaining: 164 URLs (50? unique web domains)
 
 ## Do we have the actual URLs in the web domain set?
 
