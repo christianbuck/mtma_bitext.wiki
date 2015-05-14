@@ -11,11 +11,7 @@ Initially, I selected 68 French words that occur 10 times in news2014.fr (I coul
 
 Runs:
 * 68 French words, 736 URL pairs
-* 381 French words, 4067 URL pairs
-
-## Can we get all the Linguee data from CommonCrawl?
-
-This analysis is based on the first run with 68 French words, resulting in 736 URL pairs.
+* 668 French words, 6230+ URL pairs
 
 ### PDF files
 
@@ -24,6 +20,10 @@ This analysis is based on the first run with 68 French words, resulting in 736 U
 * Total number of URLs: 736 (646 unique)
 * Loss: 33%* 
 * Remaining: 491 (459 unique)
+
+## Can we get all the Linguee data from CommonCrawl?
+
+This analysis is based on the first run with 68 French words, resulting in 736 URL pairs.
 
 ### Do we have the URLs in CommonCrawl?
 
