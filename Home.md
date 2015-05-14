@@ -95,7 +95,9 @@ The 'unaligned' may be due to boilerplate removal, which removes everything and 
 
 ### Sentence Alignment
 
-Let's do some sentence extraction, and check 
-* if we get a sentence pair with the key word
-* if that matches what Linguee has
+Given document pairs from Linguee, can we extract the same sentence pair?
+
+Starting point are the URLs for which we crawl valid HTML pages from the web.
+
+Bitext
 
