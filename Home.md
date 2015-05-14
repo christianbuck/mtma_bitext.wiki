@@ -78,7 +78,7 @@ The task of document alignment is to find the URL pair (that we know from Lingue
 * `check-linguee-matches-in-site-downloads.perl`
 * Both URLs found in domain: 45 URL pairs
 * `run-bitextor-on-all-domains.perl`
-* Bitextor finished document alignment: 33 URL pairs --- temporary loss
+* Bitextor finished document alignment: 41 URL pairs --- temporary loss
 
 Task definition:
 * Given the site crawls in `/home/pkoehn/statmt/project/crawl/data/site-crawls` (Valhalla)
