@@ -101,7 +101,14 @@ The 'unaligned' may be due to boilerplate removal, which removes everything and 
 
 Given document pairs from Linguee, can we extract the same sentence pair?
 
-Starting point are the URLs for which we crawl valid HTML pages from the web.
+Starting point are the URLs for which we crawl valid HTML pages from the web. On these we run the Bitextor sentence alignment pipeline.
 
-Bitext
+`/home/pkoehn/statmt/project/crawl/linguee/evaluate-bitextor-sentence-aligment.perl`
+
+Evaluation gives full credit for cases where sentence fragments are partial matches, e.g.,
+* Linguee: _The big man has a funny nose._
+* Bitextor: _The big man has a funny nose. Really._
+
+Bitextor performance:
+* Correctly aligned: 136/212 (64%)
 
