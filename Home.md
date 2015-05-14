@@ -2,9 +2,20 @@
 
 # Linguee Recall Study
 
-I selected 68 French words that occur 10 times in news2014.fr (I could select many more), and crawled them with Linguee. This gave me 736 URL pairs, along with aligned sentence fragments. The goal of the study is to find out how many of these we crawl with our baseline pipeline, so we have a sense of where we lose the most, and hence we could get the largest gain by better methods.
+Initially, I selected 68 French words that occur 10 times in news2014.fr (I could select many more), and crawled them with Linguee. This gave me 736 URL pairs, along with aligned sentence fragments. The goal of the study is to find out how many of these we crawl with our baseline pipeline, so we have a sense of where we lose the most, and hence we could get the largest gain by better methods.
+
+* `ssh syn`
+* `cd /home/pkoehn/statmt/project/crawl/linguee` 
+* `./crawl-lingue.perl < french-unknown-freq10.word-list`
+* `./get-urls-from-linguee.perl > french-unknown-freq10.info`
+
+Runs:
+* 68 French words, 736 URL pairs
+* 381 French words, 4067 URL pairs
 
 ## Can we get all the Linguee data from CommonCrawl?
+
+This analysis is based on the first run with 68 French words, resulting in 736 URL pairs.
 
 ### PDF files
 
@@ -45,6 +56,8 @@ The baseline pipeline here is URL matching.
 
 For now, the starting point are the URLs from Linguee. We first check if these are still alive, so we crawl them. For the ones for which we downloaded HTML documents, we check if the French contains the matched word - basic but reliable sanity check, since the French words are rare. We lose some URL pairs because the pages are Latin-1 encoded and grepping for the matched word (which is UTF-8) fails.
 
+* `download-urls.perl`
+* `check-downloaded-html-for-key-word.perl > french-unknown-freq10.crawl-check` 
 * URL pairs that are not PDF: 491 (459 unique)
 * Crawled with non-empty response: 345 URL pairs (319 unique, 142 unique web domains)
 * Successfully crawled: 216 URL pairs (193 unique, 63 unique web domains)
