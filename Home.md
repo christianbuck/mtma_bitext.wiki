@@ -87,9 +87,9 @@ Task definition:
 
 Bitextor performance:
 * `evaluate-bitextor-document-align.perl`
-* Correct: 16 (48%)
-* Wrongly aligned: 6 (18%)
-* Not aligned: 11 (33%)
+* Correct: 18 (43%)
+* Wrongly aligned: 6 (14%)
+* Not aligned: 17 (41%)
 
 Bitextor misses obvious URL patterns:
 * www.fasska.com/fr/Home004f.html - www.fasska.com/en/Home004f.html
