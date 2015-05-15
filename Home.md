@@ -11,7 +11,7 @@ Initially, I selected 68 French words that occur 10 times in news2014.fr (I coul
 
 Runs:
 * 68 French words, 736 URL pairs
-* 668 French words, 6230+ URL pairs
+* 660 French words, 6424 URL pairs, 2171 unique web domains
 
 ### PDF files
 
@@ -58,15 +58,15 @@ For now, the starting point are the URLs from Linguee. We first check if these a
 
 * `download-urls.perl`
 * `check-downloaded-html-for-key-word.perl > french-unknown-freq10.crawl-check` 
-* URL pairs that are not PDF: 491 (459 unique)
-* Crawled with non-empty response: 345 URL pairs (319 unique, 142 unique web domains)
-* Successfully crawled: 216 URL pairs (193 unique, 63 unique web domains)
-* Loss: 56%
+* URL pairs that are not PDF: 4473 (3573 unique, 1496 unique web domains)
+* Crawled with non-empty response: 2974 URL pairs (2325 unique, 879 unique web domains)
+* Successfully crawled: 1757 URL pairs (1360 unique, 438 unique web domains)
+* Loss: 61% (62%, 71%)
 
-For these 216 URLs, hence 63 unique domains, we completely crawl the domains (using Bitextor / httrack). 
+For these 1757 URLs, we completely crawl the 438 web domains (using Bitextor / httrack). 
 
-Of these 63 unique domains:
-* we excluded some since they are way too big: Canadian Parliament (73 URLs) and Europarl/europa.eu (50 URLs).
+Of these 438 unique domains:
+* we excluded some since they are way too big: Canadian Parliament (265 URLs) and Europarl/europa.eu (253 URLs).
 * we excluded some because the French and the English have different domains
 
 This leaves 51 domains.
@@ -83,11 +83,11 @@ Most, yes. Over 90%. And the rest are similar.
 
 The task of document alignment is to find the URL pair (that we know from Linguee) in the full crawl of the web site. 
 
-* Starting point: 216 URL pairs
-* Different web domains for source and target removed: 199 URL pairs
-* Big web domains removed: 78 URL pairs
+* Starting point: 1757 URL pairs (1360 unique, 439 unique web domains)
+* Different web domains for source and target removed: 1597 URL pairs (1237 unique, 387 unique web domains)
+* Big web domains removed: 848 URL pairs (720 unique, 381 unique web domains)
 * `crawl-single-domain-linguee-matches.perl`
-* Crawling completed: 75 URL pairs --- temporary loss
+* Crawling completed: 256 URL pairs --- temporary loss
 * `check-linguee-matches-in-site-downloads.perl`
 * Both URLs found in domain: 45 URL pairs
 * `run-bitextor-on-all-domains.perl`
