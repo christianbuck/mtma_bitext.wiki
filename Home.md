@@ -6,8 +6,8 @@ Initially, I selected 68 French words that occur 10 times in news2014.fr (I coul
 
 * `ssh syn`
 * `cd /home/pkoehn/statmt/project/crawl/linguee` 
-* `./crawl-lingue.perl < french-unknown-freq10.word-list`
-* `./get-urls-from-linguee.perl > french-unknown-freq10.info`
+* `./crawl-lingue.perl LANGUAGE < LANGUAGE-unknown-freq10.word-list`
+* `./get-urls-from-linguee.perl LANGUAGE > LANGUAGE-unknown-freq10.info`
 
 Runs:
 * 68 French words, 736 URL pairs
@@ -56,8 +56,8 @@ The baseline pipeline here is URL matching.
 
 For now, the starting point are the URLs from Linguee. We first check if these are still alive, so we crawl them. For the ones for which we downloaded HTML documents, we check if the French contains the matched word - basic but reliable sanity check, since the French words are rare. We lose some URL pairs because the pages are Latin-1 encoded and grepping for the matched word (which is UTF-8) fails.
 
-* `download-urls.perl`
-* `check-downloaded-html-for-key-word.perl > french-unknown-freq10.crawl-check` 
+* `download-urls.perl LANGUAGE`
+* `check-downloaded-html-for-key-word.perl > LANGUAGE-unknown-freq10.crawl-check` 
 * URL pairs that are not PDF: 4473 (3573 unique, 1496 unique web domains)
 * Crawled with non-empty response: 2974 URL pairs (2325 unique, 879 unique web domains)
 * Successfully crawled: 1757 URL pairs (1360 unique, 438 unique web domains)
@@ -86,17 +86,17 @@ The task of document alignment is to find the URL pair (that we know from Lingue
 * Starting point: 1757 URL pairs (1360 unique, 439 unique web domains)
 * Different web domains for source and target removed: 1597 URL pairs (1237 unique, 387 unique web domains)
 * Big web domains removed: 848 URL pairs (720 unique, 381 unique web domains)
-* `crawl-single-domain-linguee-matches.perl`
+* `crawl-single-domain-linguee-matches.perl LANGUAGE`
 * Crawling completed: 256 URL pairs --- temporary loss
-* `check-linguee-matches-in-site-downloads.perl > result-check-linguee-matches-in-site-downloads`
+* `check-linguee-matches-in-site-downloads.perl LANGUAGE > result-check-linguee-matches-in-site-downloads-LANGUAGE`
 * Both URLs found in domain: 45 URL pairs
-* `run-bitextor-on-all-domains.perl`
+* `run-bitextor-on-all-domains.perl LANGUAGE`
 * Bitextor finished document alignment: 41 URL pairs --- temporary loss
 
 Task definition:
 * Given the site crawls in `/home/pkoehn/statmt/project/crawl/data/site-crawls` (Valhalla)
 * Align the web pages for each site
-* Answer key: `grep -v ^C /home/pkoehn/statmt/project/crawl/data/result-check-linguee-matches-in-site-downloads` 
+* Answer key: `grep -v ^C /home/pkoehn/statmt/project/crawl/data/result-check-linguee-matches-in-site-downloads-LANGUAGE` 
 
 Bitextor performance:
 * `evaluate-bitextor-document-align.perl`
