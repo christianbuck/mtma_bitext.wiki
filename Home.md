@@ -88,7 +88,7 @@ The task of document alignment is to find the URL pair (that we know from Lingue
 * Big web domains removed: 848 URL pairs (720 unique, 381 unique web domains)
 * `crawl-single-domain-linguee-matches.perl`
 * Crawling completed: 256 URL pairs --- temporary loss
-* `check-linguee-matches-in-site-downloads.perl`
+* `check-linguee-matches-in-site-downloads.perl > result-check-linguee-matches-in-site-downloads`
 * Both URLs found in domain: 45 URL pairs
 * `run-bitextor-on-all-domains.perl`
 * Bitextor finished document alignment: 41 URL pairs --- temporary loss
