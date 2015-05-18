@@ -87,11 +87,11 @@ The task of document alignment is to find the URL pair (that we know from Lingue
 * Different web domains for source and target removed: 1597 URL pairs (1237 unique, 387 unique web domains)
 * Big web domains removed: 848 URL pairs (720 unique, 381 unique web domains)
 * `crawl-single-domain-linguee-matches.perl LANGUAGE`
-* Crawling completed: 256 URL pairs --- temporary loss
 * `check-linguee-matches-in-site-downloads.perl LANGUAGE > result-check-linguee-matches-in-site-downloads-LANGUAGE`
-* Both URLs found in domain: 45 URL pairs
+* Crawling completed: 353 URL pairs --- temporary loss
+* Both URLs found in domain: 226 URL pairs
 * `run-bitextor-on-all-domains.perl LANGUAGE`
-* Bitextor finished document alignment: 41 URL pairs --- temporary loss
+* Bitextor finished document alignment: 226 URL pairs --- temporary loss
 
 Task definition:
 * Given the site crawls in `/home/pkoehn/statmt/project/crawl/data/site-crawls` (Valhalla)
@@ -100,9 +100,9 @@ Task definition:
 
 Bitextor performance:
 * `evaluate-bitextor-document-align.perl`
-* Correct: 21 (48%)
-* Wrongly aligned: 6 (14%)
-* Not aligned: 17 (39%)
+* Correct: 94 (42%)
+* Wrongly aligned: 14 (6%)
+* Not aligned: 116 (52%)
 
 Bitextor misses obvious URL patterns:
 * www.fasska.com/fr/Home004f.html - www.fasska.com/en/Home004f.html
