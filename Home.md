@@ -57,15 +57,16 @@ The baseline pipeline here is URL matching.
 For now, the starting point are the URLs from Linguee. We first check if these are still alive, so we crawl them. For the ones for which we downloaded HTML documents, we check if the French contains the matched word - basic but reliable sanity check, since the French words are rare. We lose some URL pairs because the pages are Latin-1 encoded and grepping for the matched word (which is UTF-8) fails.
 
 * `download-urls.perl LANGUAGE`
-* `check-downloaded-html-for-key-word.perl > LANGUAGE-unknown-freq10.crawl-check` 
+* `check-downloaded-html-for-key-word.perl > LANGUAGE-unknown-freq10.crawl-check
+* URL pairs: 6424 (4917 unique)
 * URL pairs that are not PDF: 4473 (3573 unique, 1496 unique web domains)
 * Crawled with non-empty response: 2974 URL pairs (2325 unique, 879 unique web domains)
-* Successfully crawled: 1757 URL pairs (1360 unique, 438 unique web domains)
+* Successfully crawled: 1761 URL pairs (1375 unique, 448 unique web domains)
 * Loss: 61% (62%, 71%)
 
-For these 1757 URLs, we completely crawl the 438 web domains (using Bitextor / httrack). 
+For these 1761 URLs, we completely crawl the 448 web domains (using Bitextor / httrack). 
 
-Of these 438 unique domains:
+Of these 448 unique domains:
 * we excluded some since they are way too big: Canadian Parliament (265 URLs) and Europarl/europa.eu (253 URLs).
 * we excluded some because the French and the English have different domains
 
@@ -83,15 +84,16 @@ Most, yes. Over 90%. And the rest are similar.
 
 The task of document alignment is to find the URL pair (that we know from Linguee) in the full crawl of the web site. 
 
-* Starting point: 1757 URL pairs (1360 unique, 439 unique web domains)
-* Different web domains for source and target removed: 1597 URL pairs (1237 unique, 387 unique web domains)
-* Big web domains removed: 848 URL pairs (720 unique, 381 unique web domains)
 * `crawl-single-domain-linguee-matches.perl LANGUAGE`
 * `check-linguee-matches-in-site-downloads.perl LANGUAGE > result-check-linguee-matches-in-site-downloads-LANGUAGE`
-* Crawling completed: 353 URL pairs --- temporary loss
-* Both URLs found in domain: 226 URL pairs
+* `stage 1` Starting point: 1761 URL pairs (1375 unique, 448 unique web domains)
+* `stage 2` Different web domains for source and target removed: 1591 URL pairs (1245 unique, 395 unique web domains)
+* `stage 3` Big web domains removed: 881 URL pairs (741 unique, 389 unique web domains)
+* `stage 4` Crawling completed: 872 URL pairs --- temporary loss
+* `grep -v ^CH result-check-linguee-matches-in-site-downloads-LANGUAGE | wc`
+* Both URLs found in domain: 490 URL pairs
 * `run-bitextor-on-all-domains.perl LANGUAGE`
-* Bitextor finished document alignment: 226 URL pairs --- temporary loss
+* Bitextor finished document alignment: 446 URL pairs --- temporary loss
 
 Task definition:
 * Given the site crawls in `/home/pkoehn/statmt/project/crawl/data/site-crawls` (Valhalla)
@@ -100,9 +102,9 @@ Task definition:
 
 Bitextor performance:
 * `evaluate-bitextor-document-align.perl`
-* Correct: 94 (42%)
-* Wrongly aligned: 14 (6%)
-* Not aligned: 116 (52%)
+* Correct: 192 (43%)
+* Wrongly aligned: 52 (12%)
+* Not aligned: 202 (45%)
 
 Bitextor misses obvious URL patterns:
 * www.fasska.com/fr/Home004f.html - www.fasska.com/en/Home004f.html
