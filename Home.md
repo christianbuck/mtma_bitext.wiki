@@ -112,6 +112,10 @@ Bitextor misses obvious URL patterns:
 
 The 'unaligned' may be due to boilerplate removal, which removes everything and then de-duplicates pages.
 
+### Error sources
+
+Only documents that are detected to be authored in different languages may be aligned. 
+
 ### Sentence Alignment
 
 Given document pairs from Linguee, can we extract the same sentence pair?
