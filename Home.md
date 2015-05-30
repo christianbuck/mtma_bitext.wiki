@@ -116,6 +116,11 @@ The 'unaligned' may be due to boilerplate removal, which removes everything and 
 
 Only documents that are detected to be authored in different languages may be aligned. 
 
+Setup: Extract text from both sites (only preprocessing unicode normalization/sanatization), classify text spans, remove spans that are not en/fr, take most common language as 'document language'. If both pages are classified to be of the same language that's a loss, otherwise a win. 
+
+* One document classified as EN the other as FR: 474 (96.7%)
+* Both in the same language: 16 (3.3%)
+
 ### Sentence Alignment
 
 Given document pairs from Linguee, can we extract the same sentence pair?
