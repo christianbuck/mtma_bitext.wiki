@@ -121,6 +121,8 @@ Setup: Extract text from both sites (only preprocessing unicode normalization/sa
 * One document classified as EN the other as FR: 474 (96.7%)
 * Both in the same language: 16 (3.3%)
 
+Note: Bitextor might be better or worse due to tika/boilerpipe and document level language classification as opposed to classifying spans. We can get that information from the .lett files.
+
 ### Sentence Alignment
 
 Given document pairs from Linguee, can we extract the same sentence pair?
