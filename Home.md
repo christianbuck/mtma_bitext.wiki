@@ -123,6 +123,12 @@ Setup: Extract text from both sites (only preprocessing unicode normalization/sa
 
 Note: Bitextor might be better or worse due to tika/boilerpipe and document level language classification as opposed to classifying spans. We can get that information from the .lett files.
 
+### URL Matching
+
+Using exactly the same stripping as in the "Dirt Cheap"-paper we match 162 (33%) pairs, after removing "//" from paths 174 (35.5%). The latter matches correctly the case of _bla.com/index_ and _bla.com/fr/index_.
+
+Attention: This is by matching the original URLs that are kept in a comment of the end of the downloaded HTML files.
+
 ### Sentence Alignment
 
 Given document pairs from Linguee, can we extract the same sentence pair?
