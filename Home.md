@@ -57,7 +57,7 @@ The baseline pipeline here is URL matching.
 For now, the starting point are the URLs from Linguee. We first check if these are still alive, so we crawl them. For the ones for which we downloaded HTML documents, we check if the French contains the matched word - basic but reliable sanity check, since the French words are rare. We lose some URL pairs because the pages are Latin-1 encoded and grepping for the matched word (which is UTF-8) fails.
 
 * `download-urls.perl LANGUAGE`
-* `check-downloaded-html-for-key-word.perl > LANGUAGE-unknown-freq10.crawl-check
+* `check-downloaded-html-for-key-word.perl LANGUAGE` (creates LANGUAGE-*.crawl-check)
 * URL pairs: 6424 (4917 unique)
 * URL pairs that are not PDF: 4473 (3573 unique, 1496 unique web domains)
 * Crawled with non-empty response: 2974 URL pairs (2325 unique, 879 unique web domains)
