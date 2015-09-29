@@ -70,14 +70,14 @@ Of these 448 unique domains:
 * we excluded some since they are way too big: Canadian Parliament (265 URLs) and Europarl/europa.eu (253 URLs).
 * we excluded some because the French and the English have different domains
 
-This leaves 51 domains.
+This leaves 389 domains.
 
 ### Are aligned web pages under the same web domain?
 
 Most, yes. Over 90%. And the rest are similar.
 
-* Total number of URLs: 197 URL pairs (note: earlier numbers)
-* Web pages under same domain: 181 URL pairs
+* Total number of URLs: 1790 URL pairs
+* Web pages under same domain: 1591 URL pairs
 * Not on same domain: www.fifa.com ne fr.fifa.com, eng.royalcanin.com ne www.royalcanin.com, www.uefa.com ne fr.uefa.com, voilesnews.fr ne www.voilesnews.fr, www.nintendo.fr ne www.nintendo.co.uk, www.nintendo.fr ne www.nintendo.pt, www.marcmaison.com ne www.marcmaison.fr
 
 ### Document alignment
